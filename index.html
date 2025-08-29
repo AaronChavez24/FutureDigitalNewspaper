@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>BrainLink Times – September 1, 2050</title>
+  <style>
+    /* Reset some default styles */
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      background-color: #fafafa;
+      color: #333;
+      margin: 0;
+      padding: 20px;
+      line-height: 1.6;
+      max-width: 1000px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    header {
+      text-align: center;
+      border-bottom: 3px solid #222;
+      padding-bottom: 15px;
+      margin-bottom: 30px;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+      letter-spacing: 3px;
+      color: #222;
+    }
+    header p {
+      font-size: 1.1rem;
+      color: #666;
+      margin-top: 5px;
+      font-style: italic;
+    }
+    main {
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    main > div:first-child {
+      flex: 2 1 600px;
+      background: white;
+      padding: 25px 30px;
+      box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);
+      border-radius: 8px;
+    }
+    main > div:last-child {
+      flex: 1 1 300px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    h2 {
+      font-size: 2rem;
+      margin-top: 0;
+      margin-bottom: 15px;
+      color: #111;
+      border-bottom: 2px solid #222;
+      padding-bottom: 8px;
+    }
+    article p {
+      margin-bottom: 15px;
+      font-size: 1.1rem;
+    }
+    section h3 {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+      color: #222;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 6px;
+    }
+    ul {
+      list-style: none;
+      padding-left: 0;
+      font-size: 1.1rem;
+    }
+    ul li {
+      margin-bottom: 8px;
+      padding-left: 25px;
+      position: relative;
+    }
+    ul li::before {
+      content: '•';
+      position: absolute;
+      left: 0;
+      color: #0077cc;
+      font-weight: bold;
+      font-size: 1.3rem;
+      line-height: 1;
+      top: 2px;
+    }
+    ul li.positive::before {
+      content: '✅';
+      left: 0;
+      font-size: 1.2rem;
+    }
+    ul li.negative::before {
+      content: '⚠️';
+      left: 0;
+      font-size: 1.2rem;
+    }
+    #plotTwist {
+      display: none;
+      background-color: #fff8e1;
+      border-left: 6px solid #ffb300;
+      padding: 15px 20px;
+      margin-top: 20px;
+      border-radius: 5px;
+      font-size: 1.1rem;
+      color: #665c00;
+    }
+    button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      font-size: 1.1rem;
+      background-color: #0077cc;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      align-self: flex-start;
+    }
+    button:hover {
+      background-color: #005fa3;
+    }
+    .ad {
+      background-color: #e3f2fd;
+      border: 1px solid #90caf9;
+      padding: 15px 20px;
+      border-radius: 6px;
+      font-style: italic;
+      color: #0d47a1;
+      text-align: center;
+      box-shadow: 0 1px 4px rgb(0 71 161 / 0.2);
+    }
+    img {
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.9rem;
+      margin-top: 50px;
+      border-top: 1px solid #ddd;
+      padding-top: 15px;
+      color: #666;
+      font-style: italic;
+    }
+    @media (max-width: 768px) {
+      main {
+        flex-direction: column;
+      }
+      main > div {
+        flex: 1 1 100%;
+      }
+      button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🧠 BrainLink Times</h1>
+  <p>September 1, 2050 • Manila Edition</p>
+</header>
+
+<main>
+  <div>
+    <h2>New Way to Learn: Download Knowledge Straight to Your Brain</h2>
+    <article>
+      <p>Students around the world can now learn by downloading information directly into their brains. A Filipino company called NeuroNova created BrainLink, a system that lets people get new skills and knowledge instantly.</p>
+      <p>This technology uses advanced AI and quantum computers to send lessons right to the brain, so students can learn things like math, history, or new languages in just minutes.</p>
+      <p>While this makes learning faster and easier, some problems have come up. People sometimes feel tired or confused, and some try to cheat by using illegal brain software. Teachers now help students with feelings and making good choices.</p>
+    </article>
+
+    <section>
+      <h3>How This Affects Us</h3>
+      <ul>
+        <li class="positive">No more books or tests</li>
+        <li class="positive">Everyone can get top education</li>
+        <li class="negative">Some get tired or overloaded</li>
+        <li class="negative">Illegal brain software is a problem</li>
+      </ul>
+    </section>
+
+    <section id="plotTwist">
+      <h3>Surprise Update</h3>
+      <p>Some students started changing their brain devices to create fake certificates and skip rules. Now, the Education Department checks brains every month to keep things honest.</p>
+    </section>
+
+    <button onclick="revealTwist()">Show Surprise Update</button>
+  </div>
+
+  <div>
+    <div class="ad">🧠 Try BrainBoost 2.0 – Make Learning Faster in 60 Seconds!</div>
+    <div class="ad">⚡ Neural Firewall – Keep Your Mind Safe from Hackers</div>
+    <img src="future.jpg" alt="Futuristic classroom" />
+    <img src="future2.jpg" alt="Futuristic classroom" />
+  </div>
+</main>
+
+<footer>
+  &copy; 2050 BrainLink Times. All rights reserved.
+</footer>
+
+<script>
+  function revealTwist() {
+    const twist = document.getElementById("plotTwist");
+    twist.style.display = "block";
+    window.scrollTo({ top: twist.offsetTop - 20, behavior: 'smooth' });
+  }
+</script>
+
+</body>
+</html>
